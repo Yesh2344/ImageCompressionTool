@@ -32,3 +32,5 @@ To contribute to the Image Compression Tool, follow these steps:
 3. Commit your changes using `git commit -m "Added new feature"`
 4. Push your changes using `git push origin feature/new-feature`
 5. Create a pull request to merge your changes into the main branch
+
+Additional details added.
