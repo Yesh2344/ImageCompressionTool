@@ -1,0 +1,22 @@
+{
+  "name": "image-compression-tool",
+  "version": "1.0.0",
+  "description": "A modern, production-ready image compression tool built with HTML, CSS, and JavaScript.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test": "jest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.17.1",
+    "sharp": "^0.29.3",
+    "morgan": "^1.10.0",
+    "dotenv": "^10.0.0"
+  },
+  "devDependencies": {
+    "jest": "^27.4.5"
+  }
+}
