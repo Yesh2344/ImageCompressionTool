@@ -34,3 +34,6 @@ To contribute to the Image Compression Tool, follow these steps:
 5. Create a pull request to merge your changes into the main branch
 
 Additional details added.
+
+
+Additional details added.
